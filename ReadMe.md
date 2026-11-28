@@ -1,7 +1,7 @@
 # MadHattens LAN File Transfer
 Rename it, re program it,  doesn't matter to me
 
-The .exe for Windows is in the release tab
+The .exe for Windows is in the release tab and the App image is for Linux. If you open it, it will download what's needed so most of the steps below are for Raw source code.
 
 I care not what someone does with this, just dont be evil with it. If I find you doing evil with this you are no longer invited to my birthday party. 
 
@@ -41,8 +41,6 @@ Works on Ubuntu 22.04 and newer, Mint 21 and newer, Fedora, and CachyOS.
    - Fedora: `sudo dnf install python3-qt5`
    - CachyOS: `sudo pacman -S python-pyqt5`
 3. Run it: `python3 MadHattens_lan_filetransfer.py` (Linux) or `python MadHattens_lan_filetransfer.py` (Windows) you can double click on windows
-
-# if you open it and it opens up the script follow the linux app image guide
 
 
 
