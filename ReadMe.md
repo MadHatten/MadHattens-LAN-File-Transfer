@@ -11,8 +11,11 @@ transfers go straight through with just a progress bar and always land in the do
 Verified to work from Windows to Linux and Linux to Windows
 
 
-# Preface on Linux 
-sometimes you will need to right click on the .py - properties - permisions - check "Allow executing file as program" then double clicking will allow you to select "run in terminal"
+## Linux: the easy way
+
+Grab `MadHattensLANTransfer-x86_64.AppImage` from releases section on the right. Before the first run, right-click it > Properties > Permissions > tick "Allow executing file as program". Then just double-click it. No Python needed.
+
+Works on Ubuntu 22.04 and newer, Mint 21 and newer, Fedora, and CachyOS.
 
 
 
@@ -39,7 +42,7 @@ sometimes you will need to right click on the .py - properties - permisions - ch
    - CachyOS: `sudo pacman -S python-pyqt5`
 3. Run it: `python3 MadHattens_lan_filetransfer.py` (Linux) or `python MadHattens_lan_filetransfer.py` (Windows) you can double click on windows
 
-# if you open it and it opens up the script and not the app see Preface steps above
+# if you open it and it opens up the script follow the linux app image guide
 
 
 
